@@ -1,12 +1,16 @@
-# Bakery, Cafe & Shop Website Demo
+# Crumb & Co. · Bakery & Cafe (Demo)
 
-A working sample website for a fictional business, **Crumb & Co. Bakery**.
+A complete, working sample website for a fictional business, **Crumb & Co.** (Bakery · Cafe · Custom Cakes).
 
-Live demo: https://sushilambekar.github.io/bakery-shop-website-demo/
+**Live demo:** https://sushilambekar.github.io/bakery-shop-website-demo/
 
-It has three views:
-- **Website:** what customers see
-- **Book / order:** the customer's online booking or ordering flow (payments are simulated)
-- **Owner dashboard:** bookings, revenue and one-click WhatsApp reminders
+## What's included
+- Full public website: hero, about, services/menu with photos and prices, gallery, team, reviews, FAQ, opening hours, map and contact form
+- Industry tools (booking, packages, plans, timetable or custom-order builder)
+- **Customer view:** online booking or ordering with a simulated UPI payment
+- **Owner dashboard:** bookings, revenue, one-click WhatsApp reminders and website enquiries
+- Mobile-friendly, light and dark mode, no frameworks
 
-Data stays in your browser (localStorage). Built by Sushil Ambekar, Java Full Stack Developer: +91 93259 70133 · sushilambekar09@gmail.com
+Demo data stays in your browser (localStorage). Photos: Wikimedia Commons under open licences (credits in the site footer).
+
+Built by **Sushil Ambekar**, Java Full Stack Developer · +91 93259 70133 · sushilambekar09@gmail.com
